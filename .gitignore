@@ -1,0 +1,8 @@
+# Backend files
+task-management-app/node_modules
+task-management-app/.env
+
+# Frontend files
+client/node_modules
+client/.env
+client/dist
